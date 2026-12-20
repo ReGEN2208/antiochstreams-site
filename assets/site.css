@@ -305,3 +305,8 @@ h2{letter-spacing:-.005em}
 .esg li span{display:block;font-size:14px;line-height:1.55;color:var(--muted)}
 .esg .gl{width:48px;height:48px;object-fit:contain;border-radius:6px;background:#fff;box-shadow:0 0 0 1px var(--line);flex:none}
 @media (max-width:900px){.esg{grid-template-columns:1fr}}
+.mission{background:var(--green);color:#FBFAF6;padding:72px 0}
+.mission .kicker{color:var(--gold);font-weight:600;margin:0 0 8px;font-size:15px}
+.mission h2{color:#FBFAF6;margin:0 0 24px;font-size:clamp(32px,4vw,48px)}
+.mission p{color:#E7E2D6;font-size:18px;line-height:1.65;margin:0}
+.mission .two{gap:40px}
