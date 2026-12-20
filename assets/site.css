@@ -235,8 +235,9 @@ a.card .more{text-decoration:underline;text-underline-offset:4px}
 .trust .wrap{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
 .trust p{margin:0;font-size:14px;color:var(--muted);flex:0 0 auto}
 .trust ul{display:flex;gap:22px;flex-wrap:wrap;list-style:none;margin:0;padding:0;align-items:center}
-.trust img{height:40px;width:40px;object-fit:contain;filter:grayscale(1) contrast(1.35) brightness(.85);opacity:.8;border-radius:6px;transition:filter .2s,opacity .2s}
-.trust img:hover{filter:none;opacity:1}
+.trust img{height:50px;width:50px;object-fit:contain;border-radius:10px;box-shadow:0 0 0 1px var(--line);background:#fff;display:block}
+.trust ul{gap:12px}
+@media (max-width:700px){.trust ul{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:6px;scrollbar-width:thin}.trust li{flex:none}}
 .icon{width:44px;height:44px;color:var(--gold);margin-bottom:14px;display:block}
 .pull{background:var(--bark);color:#F6EFE6;padding:96px 0;position:relative;overflow:hidden}
 .pull blockquote{color:#fff;font-size:clamp(30px,4.2vw,54px);line-height:1.15;max-width:30ch;font-weight:500}
