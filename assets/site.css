@@ -287,3 +287,10 @@ h2{letter-spacing:-.005em}
 .pface{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--gold)}
 .pface.init{display:flex;align-items:center;justify-content:center;background:var(--green);color:#FBFAF6;font:600 20px/1 "Cormorant Garamond",serif}
 .plogo{width:56px;height:56px;object-fit:contain;border-radius:8px;background:#fff;box-shadow:0 0 0 1px var(--line);flex:none}
+.bring{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.bring li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 22px 20px}
+.bring li b{display:block;font:600 19px/1.3 "Cormorant Garamond",serif;color:var(--green);margin-bottom:8px}
+.bring li span{display:block;font-size:15px;line-height:1.6;color:var(--ink,#2B2F2C)}
+@media (max-width:900px){.bring{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.bring{grid-template-columns:1fr}}
+.bring.b2{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:600px){.bring.b2{grid-template-columns:1fr}}
