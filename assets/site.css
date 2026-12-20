@@ -262,3 +262,5 @@ h2{letter-spacing:-.005em}
 .withme p{margin:0;font-size:15px;line-height:1.45;color:var(--mint)}
 .withme b{color:#fff;font-weight:600}
 .cta .withme p{color:#E9DFD2}
+.trust .word{display:inline-flex;align-items:center;height:40px;padding:0 4px;font:600 17px/1 "DM Sans",sans-serif;color:#7A847E;letter-spacing:.01em}
+.trust .sep{width:1px;height:28px;background:var(--line)}
