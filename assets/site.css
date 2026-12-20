@@ -311,3 +311,4 @@ h2{letter-spacing:-.005em}
 .mission p{color:#E7E2D6;font-size:18px;line-height:1.65;margin:0}
 .mission .two{gap:40px}
 .vision{padding:40px 0 8px;background:var(--paper)}
+.hero.mid .wrap{min-height:min(60vh,560px)}.vision{padding-top:28px}
