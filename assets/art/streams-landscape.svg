@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16302A"/>
+      <stop offset=".55" stop-color="#2C4F40"/>
+      <stop offset=".78" stop-color="#6E6A45"/>
+      <stop offset="1" stop-color="#B8913A"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="1040" cy="390" r="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4DFA6" stop-opacity=".95"/>
+      <stop offset=".25" stop-color="#E7C878" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#B8913A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1D88F"/>
+      <stop offset="1" stop-color="#C9A24A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="760" fill="url(#sky)"/>
+  <circle cx="1040" cy="390" r="260" fill="url(#sun)"/>
+  <circle cx="1040" cy="400" r="46" fill="#F6E4B0" opacity=".9"/>
+  <!-- far hills -->
+  <path d="M0 430 C 160 380 300 400 420 370 S 700 330 840 380 S 1120 350 1260 370 S 1400 360 1440 372 V760 H0Z" fill="#3E5F4D" opacity=".75"/>
+  <!-- mid hills -->
+  <path d="M0 500 C 140 450 260 470 380 440 S 600 420 720 455 S 980 430 1100 450 S 1340 430 1440 448 V760 H0Z" fill="#2C4F40"/>
+  <!-- streams from three valleys -->
+  <path d="M470 445 C 500 500 560 540 640 575 S 760 625 790 660" fill="none" stroke="url(#river)" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  <path d="M1000 452 C 960 510 900 545 860 585 S 810 630 800 660" fill="none" stroke="url(#river)" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+  <path d="M720 456 C 735 520 760 570 780 610 S 792 640 796 660" fill="none" stroke="url(#river)" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <!-- near hills -->
+  <path d="M0 590 C 180 540 360 570 520 600 S 700 640 760 655 L 840 655 C 900 640 1060 600 1220 585 S 1400 590 1440 600 V760 H0Z" fill="#1E3A2F"/>
+  <!-- one river widening into the foreground -->
+  <path d="M760 655 C 740 690 700 720 620 760 L 1000 760 C 920 720 860 690 840 655 Z" fill="url(#river)" opacity=".95"/>
+  <path d="M790 668 C 780 700 760 730 730 760" stroke="#FFF3CF" stroke-width="2" opacity=".6" fill="none"/>
+  <!-- mangrove and tree silhouettes -->
+  <g fill="#14281F">
+    <path d="M140 600 q10 -60 40 -70 q30 10 38 70 z"/><rect x="176" y="560" width="6" height="45"/>
+    <path d="M1250 596 q12 -70 46 -80 q34 12 42 80 z"/><rect x="1292" y="552" width="7" height="48"/>
+    <path d="M1180 610 q8 -44 30 -52 q24 8 30 52 z"/>
+    <path d="M300 612 q8 -40 28 -46 q20 6 26 46 z"/>
+  </g>
+  <path d="M1230 640 c10 -30 20 -30 30 0 M1250 640 c8 -24 16 -24 24 0 M1268 642 c8 -20 14 -20 20 0" stroke="#14281F" stroke-width="3" fill="none"/>
+</svg>

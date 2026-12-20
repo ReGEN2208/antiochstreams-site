@@ -248,3 +248,17 @@ a.card .more{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:820px){.ph{grid-template-columns:1fr}.ph figure{max-width:300px}}
 h2{letter-spacing:-.005em}
 .card h3{font-size:26px}
+
+/* illustrated hero */
+.hero.art{background:#16302A url(art/streams-landscape.svg) center bottom/cover no-repeat}
+.hero.art::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,30,24,.82) 0%,rgba(14,30,24,.55) 45%,rgba(14,30,24,0) 75%);z-index:0}
+.hero.art .wrap{grid-template-columns:minmax(0,1fr);min-height:min(82vh,720px);padding-top:40px;padding-bottom:64px}
+.hero.art .wrap>div{max-width:640px}
+.hero.art .streams{display:none}
+.ph figure img{aspect-ratio:3/2;border-radius:6px}
+@media(max-width:820px){.hero.art::before{background:linear-gradient(180deg,rgba(14,30,24,.85) 0%,rgba(14,30,24,.6) 60%,rgba(14,30,24,.2) 100%)}.ph figure{max-width:none}}
+.withme{display:flex;align-items:center;gap:14px;margin-top:6px}
+.withme img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);flex:none}
+.withme p{margin:0;font-size:15px;line-height:1.45;color:var(--mint)}
+.withme b{color:#fff;font-weight:600}
+.cta .withme p{color:#E9DFD2}
