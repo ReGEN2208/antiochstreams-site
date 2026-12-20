@@ -274,38 +274,66 @@ cite b{color:var(--ink)}
 
 
 <style>
-.aff .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.aff .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px}
 .aff h3{font-size:22px;color:var(--green)}
-.aff ul{list-style:none;padding:0;margin:0}
-.aff li{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
-.aff li b{display:block}
-.aff li span{color:var(--muted);font-size:15px}
-@media(max-width:900px){.aff .wrap{grid-template-columns:1fr}}
+.badges{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;list-style:none;padding:0;margin:0 0 14px}
+.badges li{width:90px;text-align:center;font-size:12.5px;line-height:1.3;color:var(--muted)}
+.badges img{width:76px;height:76px;object-fit:contain;display:block;margin:0 auto 6px}
+.also{font-size:15px;color:var(--muted)}
+.org{list-style:none;padding:0;margin:0 0 28px}
+.org li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.org img{width:64px;height:64px;object-fit:contain;border-radius:6px}
+.org b{display:block}.org span{color:var(--muted);font-size:15px}
+.career{grid-column:1/-1;border-top:1px solid var(--line);padding-top:28px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px}
+.logos{display:flex;flex-wrap:wrap;gap:14px;list-style:none;padding:0;margin:0}
+.logos img{width:64px;height:64px;object-fit:contain;border-radius:8px;display:block}
+.career p{font-size:15px;color:var(--muted);margin:10px 0 0}
+@media(max-width:900px){.aff .wrap,.career{grid-template-columns:1fr}}
 </style>
-<section class="aff" aria-label="Councils and certifications">
+<section class="aff" aria-label="Certifications, councils and career">
   <div class="wrap">
     <div>
-      <h3>Current councils</h3>
-      <ul>
-        <li><b>Global Council for Responsible AI (GCRAI)</b><span>Global AI Ambassador and Singapore-Asia Chapter Founding Leader</span></li>
-        <li><b>G100 Humanity, Technology and Innovation</b><span>Global Advisory Council and Global East Chair</span></li>
-      </ul>
-    </div>
-    <div>
       <h3>Certifications</h3>
-      <ul>
-        <li><b>ICF Master Certified Coach</b><span>Mentor Coach Specialization: ACC, PCC and MCC</span></li>
-        <li><b>Certified Chair™</b><span>Advisory Board Centre</span></li>
-        <li><b>Gallup Certified CliftonStrengths Coach</b></li>
-        <li><b>Certified Systemic Team Coaching Facilitator</b></li>
-        <li><b>NLP Coach</b></li>
+      <ul class="badges">
+        <li><img src="assets/logos/icf-mcc.png" alt="ICF Master Certified Coach badge" loading="lazy">ICF Master Certified Coach</li>
+        <li><img src="assets/logos/icf-mcs-mcc.png" alt="ICF Mentor Coach Specialization, MCC level badge" loading="lazy">Mentor Coach, MCC level</li>
+        <li><img src="assets/logos/icf-mcs-pcc.png" alt="ICF Mentor Coach Specialization, PCC level badge" loading="lazy">Mentor Coach, PCC level</li>
+        <li><img src="assets/logos/icf-mcs-acc.png" alt="ICF Mentor Coach Specialization, ACC level badge" loading="lazy">Mentor Coach, ACC level</li>
+        <li><img src="assets/logos/certified-chair.png" alt="Certified Chair badge, Advisory Board Centre" loading="lazy">Certified Chair™, Advisory Board Centre</li>
+        <li><img src="assets/logos/gallup-strengths-coach.png" alt="Gallup Certified Strengths Coach badge" loading="lazy">Gallup Certified Strengths Coach</li>
       </ul>
+      <p class="also">Also a Certified Systemic Team Coaching Facilitator and NLP Coach.</p>
     </div>
     <div>
-      <h3>Former</h3>
-      <ul>
-        <li><b>Forbes Agency Council</b><span>Global Council Member, 2021 to 2024</span></li>
+      <h3>Current councils</h3>
+      <ul class="org">
+        <li><img src="assets/logos/gcrai.png" alt="Global Council for Responsible AI logo" loading="lazy"><div><b>Global Council for Responsible AI</b><span>Global AI Ambassador and Singapore-Asia Chapter Founding Leader</span></div></li>
+        <li><img src="assets/logos/g100-hti.png" alt="G100 Humanity, Technology and Innovation Wing logo" loading="lazy"><div><b>G100 Humanity, Technology and Innovation</b><span>Global Advisory Council and Global East Chair</span></div></li>
       </ul>
+      <h3>Former</h3>
+      <ul class="org">
+        <li><img src="assets/logos/forbes-agency-council-2023.png" alt="Forbes Agency Council official member badge" loading="lazy"><div><b>Forbes Agency Council</b><span>Global Council Member, 2021 to 2024</span></div></li>
+      </ul>
+    </div>
+    <div class="career">
+      <div>
+        <h3>Career</h3>
+        <ul class="logos">
+          <li><img src="assets/logos/accenture.png" alt="Accenture" title="Accenture" loading="lazy"></li>
+          <li><img src="assets/logos/ge.png" alt="GE" title="GE Digital" loading="lazy"></li>
+          <li><img src="assets/logos/dentsu.png" alt="dentsu" title="dentsu" loading="lazy"></li>
+          <li><img src="assets/logos/deloitte.png" alt="Deloitte" title="Deloitte" loading="lazy"></li>
+        </ul>
+        <p>Former Accenture Partner, GE Digital General Manager and dentsu APAC Chief Growth Officer, with earlier roles at Deloitte, WPP, Ericsson, NXP and Syngenta.</p>
+      </div>
+      <div>
+        <h3>Faculty</h3>
+        <ul class="logos">
+          <li><img src="assets/logos/smu-exd.png" alt="SMU Executive Development" title="SMU Executive Development" loading="lazy"></li>
+          <li><img src="assets/logos/ntu.png" alt="Nanyang Technological University" title="Nanyang Technological University" loading="lazy"></li>
+        </ul>
+        <p>Affiliate Faculty, SMU Executive Development. Former Adjunct Associate Professor, NTU Nanyang Business School.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -345,6 +373,7 @@ cite b{color:var(--ink)}
 .research .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px}
 .research li{margin-bottom:12px}
 .research a{color:var(--green);font-weight:500}
+.books{display:grid;grid-template-columns:1fr 1fr;gap:20px}.books a{text-decoration:none;font-size:14px;color:var(--muted);font-weight:400}.books img{width:100%;height:220px;object-fit:contain;display:block;margin-bottom:8px}.books span{display:block;color:var(--green);font-weight:600;font-size:15px;text-decoration:underline}
 @media(max-width:860px){.research .wrap{grid-template-columns:1fr}}
 </style>
 <section class="research" id="research">
@@ -360,8 +389,10 @@ cite b{color:var(--ink)}
     </div>
     <div>
       <h3>Books</h3>
-      <p><a href="https://readabook.store/collections/write-edition-ebooks/products/9789819442706">#AWAKEN: Greening the Blue Ocean</a> (Write Editions)</p>
-      <p><a href="https://www.amazon.sg/unshaken-Unleash-Superpowers-Purposefully-Digital/dp/981183752X">#unshaken in Digital Genesis</a>, #1 international bestseller</p>
+      <div class="books">
+        <a href="https://readabook.store/collections/write-edition-ebooks/products/9789819442706"><img src="assets/logos/book-awaken.png" alt="Cover of #AWAKEN: Greening the Blue Ocean" loading="lazy"><span>#AWAKEN: Greening the Blue Ocean</span>Write Editions</a>
+        <a href="https://www.amazon.sg/unshaken-Unleash-Superpowers-Purposefully-Digital/dp/981183752X"><img src="assets/logos/book-unshaken.png" alt="Cover of #unshaken in Digital Genesis" loading="lazy"><span>#unshaken in Digital Genesis</span>#1 international bestseller</a>
+      </div>
     </div>
   </div>
 </section>
