@@ -267,3 +267,16 @@ h2{letter-spacing:-.005em}
 .trust .sep{width:1px;height:28px;background:var(--line)}
 .wide .photo img{aspect-ratio:16/7;object-position:50% 60%!important}
 @media (max-width:700px){.grid2{grid-template-columns:1fr!important}}
+.tribe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.tribe .member{text-align:center;padding:24px 18px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.tribe .face{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 50%;display:flex;margin:0 auto 14px;box-shadow:0 0 0 3px #fff,0 0 0 4px var(--gold)}
+.tribe .face.init{align-items:center;justify-content:center;background:var(--green);color:#FBFAF6;font:600 34px/1 "Cormorant Garamond",serif;letter-spacing:.04em}
+.tribe h3{margin:0 0 4px;font-size:20px}
+.tribe .role{margin:0 0 10px;color:var(--gold);font-weight:600;font-size:14px}
+.tribe .member p:last-child{margin-bottom:0}
+.tribe.ai{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.tribe.ai .member{padding:18px 12px}
+.tribe.ai .face{width:84px;height:84px}
+.tribe.ai h3{font-size:17px}
+.tribe.ai .role{color:var(--muted);font-weight:500;font-size:13px}
+@media (max-width:800px){.tribe{grid-template-columns:1fr}.tribe.ai{grid-template-columns:repeat(2,minmax(0,1fr))}}
