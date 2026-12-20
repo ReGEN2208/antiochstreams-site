@@ -17,7 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"ProfessionalService","@id":"https://www.antiochstreams.com/#org","name":"Antioch Streams Pte. Ltd.","url":"https://www.antiochstreams.com/","logo":"https://www.antiochstreams.com/assets/logo.png","email":"HQ@antiochstreams.com","address":{"@type":"PostalAddress","streetAddress":"60 Paya Lebar Road, #06-28 Paya Lebar Square","postalCode":"409051","addressCountry":"SG"},"areaServed":["Singapore","Malaysia","Hong Kong","Philippines","Asia"],"founder":{"@id":"https://www.antiochstreams.com/#rachel"},"sameAs":["https://www.linkedin.com/company/antiochstreams"],"knowsAbout":["Family business succession","Family governance","Board advisory","Executive coaching","ICF mentor coaching","Regenerative leadership"]},
+{"@type":"ProfessionalService","@id":"https://www.antiochstreams.com/#org","name":"Antioch Streams Pte. Ltd.","url":"https://www.antiochstreams.com/","logo":"https://www.antiochstreams.com/assets/logo.png","email":"HQ@antiochstreams.com","address":{"@type":"PostalAddress","addressCountry":"SG"},"areaServed":["Singapore","Malaysia","Hong Kong","Philippines","Asia"],"founder":{"@id":"https://www.antiochstreams.com/#rachel"},"sameAs":["https://www.linkedin.com/company/antiochstreams"],"knowsAbout":["Family business succession","Family governance","Board advisory","Executive coaching","ICF mentor coaching","Regenerative leadership"]},
 {"@type":"Person","@id":"https://www.antiochstreams.com/#rachel","name":"Dr Rachel Ooi","jobTitle":"Founder and President","worksFor":{"@id":"https://www.antiochstreams.com/#org"},"hasCredential":["ICF Master Certified Coach (MCC)","Gallup Certified CliftonStrengths Coach","Certified Systemic Team Coaching Facilitator","NLP Coach","DBA","APsyD","ThD","DSc (Hon.), EIMT Switzerland","ICF Mentor Coach Specialization (ACC, PCC, MCC)","Certified Chair, Advisory Board Centre"],"sameAs":["https://www.linkedin.com/in/rachelooi/","https://scholar.google.com/citations?user=Pd5LOSIAAAAJ","https://orcid.org/0009-0004-2957-8241","https://www.researchgate.net/profile/Rachel-Ooi-7"]}
 ]}
 </script>
@@ -255,20 +255,24 @@ cite b{color:var(--ink)}
 
 <style>
 .awards{background:#F1EEE6;padding:56px 0}
-.awards ul{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.rec{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:48px;align-items:center}.rec figure{margin:0}.rec img{width:100%;height:auto;border-radius:4px;display:block}.rec figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.awards ul{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 .awards li{border-top:2px solid var(--gold);padding-top:12px;font-size:15px}
 .awards li b{display:block;font-size:16px}
-@media(max-width:900px){.awards ul{grid-template-columns:1fr 1fr}}
+@media(max-width:800px){.rec{grid-template-columns:1fr}.rec figure{max-width:360px}}
 @media(max-width:520px){.awards ul{grid-template-columns:1fr}}
 </style>
 <section class="awards" aria-label="Recognition">
-  <div class="wrap">
+  <div class="wrap rec">
+    <figure><img src="assets/rachel-wef-award-2026.jpg" alt="Dr Rachel Ooi receiving the Exceptional Women of Excellence award at the Women Economic Forum and G100 Global Meet, Kuala Lumpur, October 2026" loading="lazy" width="760" height="1013"><figcaption>Exceptional Women of Excellence, Women Economic Forum and G100 Global Meet, Kuala Lumpur, October 2026</figcaption></figure>
+    <div>
     <h2>Recognition</h2>
     <ul>
       <li><b>Global Regenerative Transformation Excellence Award 2026</b>Dr Rachel Ooi and Antioch Streams, CEO Monthly Business Transformation Awards</li>
       <li><b>Exceptional Woman of Excellence 2026</b>G100 and the Women Economic Forum (WEF)</li>
             <li><b>Global Women of Influence</b>Winner 2024, Hall of Fame 2025, Legacy of Impact 2026</li>
     </ul>
+    </div>
   </div>
 </section>
 
@@ -393,6 +397,9 @@ cite b{color:var(--ink)}
         <a href="https://readabook.store/collections/write-edition-ebooks/products/9789819442706"><img src="assets/logos/book-awaken.png" alt="Cover of #AWAKEN: Greening the Blue Ocean" loading="lazy"><span>#AWAKEN: Greening the Blue Ocean</span>Write Editions</a>
         <a href="https://www.amazon.sg/unshaken-Unleash-Superpowers-Purposefully-Digital/dp/981183752X"><img src="assets/logos/book-unshaken.png" alt="Cover of #unshaken in Digital Genesis" loading="lazy"><span>#unshaken in Digital Genesis</span>#1 international bestseller</a>
       </div>
+      <h3 style="margin-top:28px">Contributed chapters</h3>
+      <p><i>What We Leave Alive to Steward? From Neurons to Organisations, and Boardrooms to Nations</i>, in Leading Beyond Borders: Building the G100 Mission Million Legacy</p>
+      <p>Contributing author, Women Entrepreneurs Shaping a Sustainable Future (G100)</p>
     </div>
   </div>
 </section>
@@ -427,7 +434,7 @@ footer .fine{grid-column:1/-1;max-width:none;border-top:1px solid rgba(255,255,2
   <div class="wrap">
     <div>
       <img src="assets/logo-white.png" alt="Antioch Streams" loading="lazy">
-      <p>Antioch Streams Pte. Ltd. (UEN 202341825E)<br>60 Paya Lebar Road, #06-28 Paya Lebar Square, Singapore 409051</p>
+      <p>Antioch Streams Pte. Ltd.<br>UEN 202341825E, Singapore</p>
     </div>
     <div>
       <p><b style="color:#fff">Contact</b><br>HQ@antiochstreams.com<br><a href="https://www.linkedin.com/company/antiochstreams">LinkedIn</a></p>
