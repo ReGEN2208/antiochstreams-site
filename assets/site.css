@@ -295,3 +295,13 @@ h2{letter-spacing:-.005em}
 @media (max-width:600px){.bring{grid-template-columns:1fr}}
 .bring.b2{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:600px){.bring.b2{grid-template-columns:1fr}}
 .logos .sep{width:1px;align-self:stretch;background:var(--line);margin:0 4px}
+.esg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.esg .pillar{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px 24px}
+.esg .letter{font:600 56px/1 "Cormorant Garamond",serif;color:var(--gold);margin:0 0 6px}
+.esg h3{margin:0 0 14px;font-size:22px}
+.esg ul{list-style:none;margin:0;padding:0}
+.esg li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--line)}
+.esg li b{display:block;font-size:15px;margin-bottom:4px}
+.esg li span{display:block;font-size:14px;line-height:1.55;color:var(--muted)}
+.esg .gl{width:48px;height:48px;object-fit:contain;border-radius:6px;background:#fff;box-shadow:0 0 0 1px var(--line);flex:none}
+@media (max-width:900px){.esg{grid-template-columns:1fr}}
