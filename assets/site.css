@@ -264,3 +264,4 @@ h2{letter-spacing:-.005em}
 .cta .withme p{color:#E9DFD2}
 .trust .word{display:inline-flex;align-items:center;height:40px;padding:0 4px;font:600 17px/1 "DM Sans",sans-serif;color:#7A847E;letter-spacing:.01em}
 .trust .sep{width:1px;height:28px;background:var(--line)}
+.wide .photo img{aspect-ratio:16/7;object-position:50% 60%!important}
