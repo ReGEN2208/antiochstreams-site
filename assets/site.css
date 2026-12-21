@@ -370,3 +370,7 @@ h2{letter-spacing:-.005em}
 .tribe h3,.tribe.four h3,.tribe.ai h3{font-size:18px;line-height:1.3}
 .tribe .role,.tribe.ai .role{font-size:14px;font-weight:600;line-height:1.4;margin:0 0 8px}
 .tribe .member p:not(.role):not(.tag){font-size:14.5px;line-height:1.55;color:var(--ink,#1d2a24)}
+
+.narrow{max-width:780px}
+.narrow h2{margin-top:36px}
+.narrow p{font-size:17px;line-height:1.7}
