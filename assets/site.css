@@ -374,3 +374,6 @@ h2{letter-spacing:-.005em}
 .narrow{max-width:780px}
 .narrow h2{margin-top:36px}
 .narrow p{font-size:17px;line-height:1.7}
+.gateway .fig b{font-size:clamp(40px,4.4vw,60px);white-space:nowrap}
+@media(max-width:600px){.gateway .fig b{font-size:34px}}
+.gateway .note{margin-top:22px}
