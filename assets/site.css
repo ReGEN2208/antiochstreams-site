@@ -327,3 +327,9 @@ h2{letter-spacing:-.005em}
 .qtrack .qcard{width:min(380px,80vw);flex:none}
 @keyframes qroll{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 12px))}}
 @media (prefers-reduced-motion:reduce){.qtrack{animation:none;flex-wrap:wrap;width:auto}.qdup{display:none}.qtrack .qcard{width:100%}}
+.qtag{display:inline-block;margin-top:8px;font-style:normal;font-size:12px;padding:2px 10px;border-radius:999px;background:var(--sand,#F1ECE1);color:var(--bark)}
+.papers.seven{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.papers.seven .paper h3{font-size:20px}
+@media(max-width:1100px){.papers.seven{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.papers.seven{grid-template-columns:1fr}}
+.legal{max-width:780px}.legal h2{font-size:24px;margin:32px 0 8px}.legal p{font-size:16px;line-height:1.7}
