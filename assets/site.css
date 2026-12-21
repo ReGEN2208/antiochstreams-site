@@ -97,8 +97,9 @@ header .btn{padding:10px 16px;font-size:15px}
 .ip div{padding:22px 24px 22px 0;border-bottom:1px solid rgba(255,255,255,.2)}
 .ip b{display:block;font-family:"Cormorant Garamond",serif;font-size:23px;color:#fff;margin-bottom:4px}
 .ip span{color:var(--mint);font-size:15px}
-@media(max-width:860px){.ip{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.ip{grid-template-columns:1fr}}
+.ip.eight{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:860px){.ip,.ip.eight{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.ip,.ip.eight{grid-template-columns:1fr}}
 
 /* papers */
 .papers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
