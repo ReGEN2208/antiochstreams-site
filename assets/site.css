@@ -377,3 +377,5 @@ h2{letter-spacing:-.005em}
 .gateway .fig b{font-size:clamp(40px,4.4vw,60px);white-space:nowrap}
 @media(max-width:600px){.gateway .fig b{font-size:34px}}
 .gateway .note{margin-top:22px}
+.film video{width:100%;height:auto;aspect-ratio:16/9;border-radius:6px;background:#183426;display:block;margin-top:20px}
+.film .lead-s{max-width:62ch}
