@@ -274,7 +274,8 @@ h2{letter-spacing:-.005em}
 .tribe h3{margin:0 0 4px;font-size:20px}
 .tribe .role{margin:0 0 10px;color:var(--gold);font-weight:600;font-size:14px}
 .tribe .member p:last-child{margin-bottom:0}
-.tribe.ai{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.tribe.ai{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+@media (max-width:1100px){.tribe.ai{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .tribe.ai .member{padding:18px 12px}
 .tribe.ai .face{width:84px;height:84px}
 .tribe.ai h3{font-size:17px}
