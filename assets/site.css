@@ -390,3 +390,11 @@ h2{letter-spacing:-.005em}
 .cocoach img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}
 .cocoach p{margin:0;font-size:15px;line-height:1.5}
 .cocoach.top{margin:0 0 24px;padding:0 0 20px;border-top:0;border-bottom:1px solid rgba(0,0,0,.08)}
+
+/* ReGEN Legacy bar shared with regencities.com and mangrovemutuals.com */
+.legacy{background:#0E1512;color:#C9D1CC;font-size:13px}
+.legacy .wrap{display:flex;gap:18px;align-items:center;min-height:34px;flex-wrap:wrap}
+.legacy span{opacity:.8}
+.legacy a{text-decoration:none;opacity:.85}
+.legacy a:hover{opacity:1;text-decoration:underline}
+.legacy a[aria-current]{opacity:1;color:#fff;font-weight:600}
