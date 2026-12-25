@@ -398,3 +398,7 @@ h2{letter-spacing:-.005em}
 .legacy a{text-decoration:none;opacity:.85}
 .legacy a:hover{opacity:1;text-decoration:underline}
 .legacy a[aria-current]{opacity:1;color:#fff;font-weight:600}
+/* Insights hero: show the Impact Week group photo whole, not cropped square */
+.ph .pair.one:has(img[src$="rachel-impact-week-2025.jpg"]){max-width:520px}
+.ph .pair img[src$="rachel-impact-week-2025.jpg"]{aspect-ratio:auto;object-fit:contain}
+@media(max-width:820px){.ph .pair.one:has(img[src$="rachel-impact-week-2025.jpg"]){max-width:100%}}
